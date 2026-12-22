@@ -5,11 +5,25 @@
 ![DAX](https://img.shields.io/badge/DAX-Financial_Measures-blue)
 ![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
 
+## Table of Contents
+
+1. [Project Overview](#1-project-overview)
+2. [Business Problem](#2-business-problem)
+3. [Project Objectives](#3-project-objectives)
+4. [Tools and Technologies](#4-tools-and-technologies)
+5. [Data Model Architecture](#5-data-model-architecture)
+6. [Dashboard Structure](#6-dashboard-structure)
+7. [Key Financial Findings](#8-key-financial-findings)
+8. [Strategic Recommendations](#9-strategic-recommendations)
+9. [Project Deliverables](#10-project-deliverables)
+10. [Repository Structure](#11-repository-structure)
+11. [Project Purpose](#12-project-purpose)
+
 ## 1. Project Overview
 
 This project explores the financial performance of FinSight Distribution & Consumer Products Ltd., a Nigerian FMCG distribution company operating across multiple commercial centres.
 
-The analysis focuses on the company's financial performance over the 2024–2025 period, investigating why increasing revenue has not translated into corresponding profit growth.
+The analysis focuses on the company's financial performance for 2024–2025, investigating why rising revenue has not translated into corresponding profit growth.
 
 Using Power BI, Power Query, DAX, and financial data modelling, I developed an interactive financial reporting solution to help management understand revenue performance, cost structures, profitability, and operational efficiency.
 
@@ -66,7 +80,7 @@ A dynamic Date Table was also created in Power BI using DAX to support time-base
 
 Provides an overview of the company's financial performance through key financial indicators and visualisations.
 
-![Executive Dashboard](Images/Executive-Dashboard.png)
+![Executive Dashboard](Images/Executive%20Dashboard.png)
 
 ### Profit & Loss Analysis
 
@@ -81,9 +95,13 @@ Presents the company's financial statement, including:
 - Other Expenses
 - Profit Before Tax
 
+![P & L Expense Analysis](Images/P%20%26%20L%20Expense%20Analysis.png)
+
 ### Branch and Department Performance
 
 Examines financial performance and expenditure across branches, departments and cost centres to highlight areas requiring management attention.
+
+![Branch and Department Performance Analysis](Images/Branch%20and%20Department%20Performance%20Analysis.png)
 
 ## 7. Key Financial Findings
 
