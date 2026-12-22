@@ -13,11 +13,11 @@
 4. [Tools and Technologies](#4-tools-and-technologies)
 5. [Data Model Architecture](#5-data-model-architecture)
 6. [Dashboard Structure](#6-dashboard-structure)
-7. [Key Financial Findings](#8-key-financial-findings)
-8. [Strategic Recommendations](#9-strategic-recommendations)
-9. [Project Deliverables](#10-project-deliverables)
-10. [Repository Structure](#11-repository-structure)
-11. [Project Purpose](#12-project-purpose)
+7. [Key Financial Findings](#7-key-financial-findings)
+8. [Strategic Recommendations](#8-strategic-recommendations)
+9. [Project Deliverables](#9-project-deliverables)
+10. [Repository Structure](#10-repository-structure)
+11. [Project Purpose](#11-project-purpose)
 
 ## 1. Project Overview
 
